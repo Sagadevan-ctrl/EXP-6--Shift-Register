@@ -1,3 +1,7 @@
+[EXPT-6.pdf](https://github.com/user-attachments/files/36263647/EXPT-6.pdf)
+[EXPT-6.pdf](https://github.com/user-attachments/files/36263634/EXPT-6.pdf)
+
+
 # EXP-6--Shift-Register
 # Design and Verification of a 4-bit Serial-In Parallel-Out (SIPO) Shift Register
 ## Aim
@@ -82,6 +86,7 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
+<img width="792" height="762" alt="image" src="https://github.com/user-attachments/assets/2d9e3606-443c-4302-b4e1-26cfc65e75e4" />
 
 
 
